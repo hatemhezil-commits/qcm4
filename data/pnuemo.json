@@ -9405,7 +9405,8 @@
             "L'évolution est habituellement favorable sans traitement"
           ],
           "correct_option_ids": [
-            1
+            1,
+            4
           ]
         },
         {
@@ -9632,9 +9633,9 @@
             "La CRP"
           ],
           "correct_option_ids": [
+            0,
             1,
-            2,
-            4
+            3
           ]
         },
         {
@@ -10922,7 +10923,6 @@
             "Kyste hydatique"
           ],
           "correct_option_ids": [
-            0,
             3
           ]
         },
@@ -10978,6 +10978,7 @@
           ],
           "correct_option_ids": [
             0,
+            1,
             2
           ]
         },
