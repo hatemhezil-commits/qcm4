@@ -5179,10 +5179,8 @@
               "Exérèse endoscopique sans étude anatomopathologique."
             ],
             "correct_option_ids": [
-              3
-            ],
-            "explanation": "",
-            "reviewed": false
+              2
+            ]
           }
         ],
         "2023": [
@@ -7179,10 +7177,8 @@
               "Le traitement est chirurgical précédé par une chimiothérapie"
             ],
             "correct_option_ids": [
-              2
-            ],
-            "explanation": "",
-            "reviewed": false
+              3
+            ]
           },
           {
             "question": "Pour l'adénome hépatocellulaire :",
@@ -17236,11 +17232,8 @@
               "Des actions violentes entrainant l'ouverture de la peau"
             ],
             "correct_option_ids": [
-              0,
-              1
-            ],
-            "explanation": "",
-            "reviewed": false
+              0
+            ]
           },
           {
             "question": "Les traumatismes ouverts de l'abdomen sont:",
@@ -18114,10 +18107,9 @@
               "Tuméfaction réductible impulsive à la toux."
             ],
             "correct_option_ids": [
+              1,
               2
-            ],
-            "explanation": "",
-            "reviewed": false
+            ]
           },
           {
             "question": "La hernie crurale est une hernie :",
@@ -18185,11 +18177,8 @@
               "Sans traitement l'évolution est favorable."
             ],
             "correct_option_ids": [
-              0,
-              3
-            ],
-            "explanation": "",
-            "reviewed": false
+              0
+            ]
           }
         ],
         "2020": [
