@@ -1546,6 +1546,64 @@
     },
     "Estomac & duodénum": {
       "cancer de l'estomac": {
+        "2027": [
+          {
+            "question": "Quel est le type histologique le plus fréquent du cancer de l'estomac ?",
+            "options": [
+              "Le lymphome malin non hodgkinien",
+              "La tumeur stromale gastro-intestinale (GIST)",
+              "L'adénocarcinome",
+              "La tumeur neuroendocrine"
+            ],
+            "correct_option_ids": [
+              2
+            ],
+            "explanation": "",
+            "reviewed": false
+          },
+          {
+            "question": "Quelle est la localisation anatomique la plus fréquente du cancer gastrique ?",
+            "options": [
+              "La petite courbure verticale",
+              "L'antre",
+              "Le fundus",
+              "Le cardia"
+            ],
+            "correct_option_ids": [
+              1
+            ],
+            "explanation": "",
+            "reviewed": false
+          },
+          {
+            "question": "Concernant la linite plastique, laquelle de ces affirmations est vraie ?",
+            "options": [
+              "Elle correspond histologiquement à un adénocarcinome à cellules indépendantes",
+              "Le diagnostic endoscopique est facile grâce aux ulcérations",
+              "Son pronostic est généralement bon à 5 ans",
+              "Elle se caractérise par une excellente réponse à la chimiothérapie"
+            ],
+            "correct_option_ids": [
+              0
+            ],
+            "explanation": "",
+            "reviewed": false
+          },
+          {
+            "question": "Le syndrome de Krukenberg correspond à une métastase localisée au niveau :",
+            "options": [
+              "Du cerveau",
+              "Des surrénales",
+              "Des ovaires",
+              "De la rate"
+            ],
+            "correct_option_ids": [
+              2
+            ],
+            "explanation": "",
+            "reviewed": false
+          }
+        ],
         "2026": [
           {
             "question": "En cas de cancer gastrique, quel examen d'imagerie est le plus performant pour évaluer l'extension ganglionnaire (stade N) et l'infiltration en profondeur (stade T) avant la chirurgie ?",
@@ -2621,6 +2679,36 @@
         ]
       },
       "gastrites & dyspepsie fonctionnelle": {
+        "2027": [
+          {
+            "question": "Le contrôle de l'éradication de l'Helicobacter pylori se fait par toutes ces méthodes sauf une ; laquelle ?",
+            "options": [
+              "Test respiratoire",
+              "Recherche d'Ag d'Helicobacter pylori dans les selles",
+              "Sérologie H. pylori",
+              "Test PCR"
+            ],
+            "correct_option_ids": [
+              2
+            ],
+            "explanation": "",
+            "reviewed": false
+          },
+          {
+            "question": "Hélicobacter pylori (HP): Réponse fausse",
+            "options": [
+              "Est une bactérie de type bacille Gram négatif spiralée à croissance lente",
+              "L'Algérie est classée parmi les pays à forte prévalence",
+              "Est associé à un risque élevé de carcinome gastrique ou de lymphome digestif",
+              "Le traitement actuel repose sur une double antibiothérapie"
+            ],
+            "correct_option_ids": [
+              3
+            ],
+            "explanation": "",
+            "reviewed": false
+          }
+        ],
         "2026": [
           {
             "question": "Les signes d'alarme en faveur d'une dyspepsie organique :",
@@ -3309,6 +3397,36 @@
         ]
       },
       "maladie ulcéreuse et ses complications (ulcère gastroduodénale)": {
+        "2027": [
+          {
+            "question": "La perforation d'un ulcère du bulbe duodénal : réponse fausse",
+            "options": [
+              "Est un accident évolutif de la maladie ulcéreuse",
+              "Est favorisée par les médicaments gastrotoxiques",
+              "Peut-être bouchée ou en péritoine libre",
+              "Le pneumopéritoine est indispensable à son diagnostic"
+            ],
+            "correct_option_ids": [
+              3
+            ],
+            "explanation": "",
+            "reviewed": false
+          },
+          {
+            "question": "L'ulcère du bulbe duodénal est : réponse fausse",
+            "options": [
+              "Est fortement lié à l'infection à Helicobacter pylori",
+              "L'hémorragie digestive est la complication la plus fréquente",
+              "La résistance à un traitement médical bien conduit doit faire évoquer un syndrome de Zollinger Ellison",
+              "Est caractérisé par une perte de substance limitée à la muqueuse"
+            ],
+            "correct_option_ids": [
+              3
+            ],
+            "explanation": "",
+            "reviewed": false
+          }
+        ],
         "2025": [
           {
             "question": "Quel est le type de douleur typique d'un ulcère duodénal ?",
@@ -3999,6 +4117,61 @@
     },
     "Intestin grêle, côlon & rectum (tumeurs et polypes)": {
       "cancer du côlon": {
+        "2027": [
+          {
+            "question": "Concernant les signes révélateurs du cancer du côlon droit :",
+            "options": [
+              "Rectorragies abondantes fréquentes",
+              "Anémie ferriprive possible",
+              "Altération de l'état général possible",
+              "Syndrome occlusif fréquent d'emblée",
+              "Masse abdominale parfois palpable"
+            ],
+            "correct_option_ids": [
+              1,
+              2,
+              4
+            ],
+            "explanation": "",
+            "reviewed": false
+          },
+          {
+            "question": "Concernant le cancer du côlon gauche :",
+            "options": [
+              "Les troubles du transit sont fréquents",
+              "Le syndrome occlusif est plus fréquent que dans le côlon droit",
+              "Les rectorragies peuvent être présentes",
+              "L'anémie est toujours absente",
+              "Les selles peuvent devenir étroites"
+            ],
+            "correct_option_ids": [
+              0,
+              1,
+              2,
+              4
+            ],
+            "explanation": "",
+            "reviewed": false
+          },
+          {
+            "question": "À propos du traitement des cancers coliques:",
+            "options": [
+              "La chirurgie est le traitement principal des formes localisées",
+              "Le curage ganglionnaire est important",
+              "Une chimiothérapie adjuvante peut être indiquée",
+              "La radiothérapie est systématique pour le côlon",
+              "Les thérapies ciblées existent dans les formes métastatiques"
+            ],
+            "correct_option_ids": [
+              0,
+              1,
+              2,
+              4
+            ],
+            "explanation": "",
+            "reviewed": false
+          }
+        ],
         "2026": [
           {
             "question": "Un adénocarcinome du côlon classé T1N0 selon la classification TNM correspond à :",
@@ -4354,6 +4527,26 @@
         ]
       },
       "cancer du rectum (ou cancer colorectal)": {
+        "2027": [
+          {
+            "question": "Concernant les facteurs de risque du cancer colorectal :",
+            "options": [
+              "Les antécédents familiaux augmentent le risque",
+              "Les MICI coliques sont un facteur favorisant",
+              "Le tabagisme n'a aucun rôle",
+              "L'alimentation riche en viande rouge favorise le risque",
+              "L'activité physique est protectrice"
+            ],
+            "correct_option_ids": [
+              0,
+              1,
+              3,
+              4
+            ],
+            "explanation": "",
+            "reviewed": false
+          }
+        ],
         "2026": [
           {
             "question": "Parmi les propositions suivantes concernant le cancer du rectum, laquelle est inexacte ?",
@@ -5017,6 +5210,22 @@
         ]
       },
       "polypes et polyposes digestives": {
+        "2027": [
+          {
+            "question": "Concernant la polypose adénomateuse familiale, toutes les propositions sont justes sauf une laquelle ?",
+            "options": [
+              "Est une maladie héréditaire autosomique dominante",
+              "Est à l'origine de 40% des cancers colo-rectaux",
+              "Est liée à une mutation du gène APC porté par le chromosome5 5q24",
+              "En l'absence de colectomie préventive la cancérisation est constante"
+            ],
+            "correct_option_ids": [
+              1
+            ],
+            "explanation": "",
+            "reviewed": false
+          }
+        ],
         "2026": [
           {
             "question": "Patiente de 45 ans, père décédé d'un cancer colorectal. La coloscopie de dépistage retrouve une centaine de polypes adénomateux disséminés sur tout le côlon et le rectum. Le traitement repose :",
@@ -6760,6 +6969,83 @@
         ]
       },
       "tuberculose digestive": {
+        "2027": [
+          {
+            "question": "Le syndrome de Koenig se caractérise par :",
+            "options": [
+              "Des douleurs abdominales s déclenchées par la prise d'aliments gras.",
+              "Des rectorragies récidivantes.",
+              "Des diarrhées chroniques.",
+              "Des crises sub-occlusives spontanément résolutives"
+            ],
+            "correct_option_ids": [
+              3
+            ],
+            "explanation": "",
+            "reviewed": false
+          },
+          {
+            "question": "En cas de tuberculose digestive est péritonéale la contamination se fait surtout (cocher la réponse juste)",
+            "options": [
+              "Voie lymphatique",
+              "Voie endogène",
+              "Voie hématologique",
+              "Par Contiguïté"
+            ],
+            "correct_option_ids": [
+              2
+            ],
+            "explanation": "",
+            "reviewed": false
+          },
+          {
+            "question": "En cas de tuberculose digestive (cocher les réponses fausses)",
+            "options": [
+              "La forme hypertrophique est la plus fréquente",
+              "L'atteinte iléo caecale est plus fréquente",
+              "Peut intéresser la région ano périnéale",
+              "La biopsie se fait par coelioscopie"
+            ],
+            "correct_option_ids": [
+              0,
+              3
+            ],
+            "explanation": "",
+            "reviewed": false
+          },
+          {
+            "question": "Pour la tuberculose péritonéale (cocher la ou les réponse justes)",
+            "options": [
+              "Le diagnostic est basé sur l'isolement du bacille du Koch dans le liquide d'ascite",
+              "L'ascite est exsudative hypercellulaire a cellules neutrophiles",
+              "La forme ascitique est la plus fréquente",
+              "Le diagnostic différentiel se fait avec la carcinose péritonéale"
+            ],
+            "correct_option_ids": [
+              2,
+              3
+            ],
+            "explanation": "",
+            "reviewed": false
+          },
+          {
+            "question": "Le traitement de la tuberculose digestive et péritonéale (cocher la ou les réponses Justes)",
+            "options": [
+              "Est médical",
+              "La chirurgie est exceptionnelle",
+              "Peut-être induit sans preuve histologique",
+              "Basé sur des antibiotiques avec ou sans corticoïdes"
+            ],
+            "correct_option_ids": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "explanation": "",
+            "reviewed": false
+          }
+        ],
         "2026": [
           {
             "question": "La localisation intestinale de la tuberculose se différencie de la maladie de Crohn par :",
@@ -7605,6 +7891,66 @@
         ]
       },
       "cirrhose": {
+        "2027": [
+          {
+            "question": "Concernant le syndrome hépatorénal :",
+            "options": [
+              "Il s'agit une insuffisance rénale chronique",
+              "Il est favorisé par la vasoconstriction rénale.",
+              "Une protéinurie importante est caractéristique.",
+              "Son traitement repose sur des ponctions d'ascite répétées"
+            ],
+            "correct_option_ids": [
+              1
+            ],
+            "explanation": "",
+            "reviewed": false
+          },
+          {
+            "question": "Concernant le score de Child-Pugh :",
+            "options": [
+              "Il comprend le degré des varices oesophagiènne",
+              "Il intègre la bilirubinémie, l'albuminémie et le TP/INR.",
+              "Il prend en compte l'ascite et l'encéphalopathie hépatique.",
+              "Un score de 12 correspond à un stade Child A."
+            ],
+            "correct_option_ids": [
+              1,
+              2
+            ],
+            "explanation": "",
+            "reviewed": false
+          },
+          {
+            "question": "L'interêt de fibroscann dans la cirrhose :",
+            "options": [
+              "Permet de poser un diagnostic non invasif de cirrhose hépatique.",
+              "Permet toujours de rechercher l'étiologie",
+              "Permet de détecter le carcinome hépatocellulaire",
+              "Permet de diagnostiquer avec certitude une hypertension portale cliniquement significative."
+            ],
+            "correct_option_ids": [
+              0
+            ],
+            "explanation": "",
+            "reviewed": false
+          },
+          {
+            "question": "A propos de la gynécomastie chez un patient cirrhotique fait évoquer :",
+            "options": [
+              "Elle fait évoquer un carcinoma hépatocellulaire",
+              "Signe une insuffisance hépatocellulaire",
+              "Témoigne d'une ascite réfractaire",
+              "Elle est liées aux troubles hormonaux"
+            ],
+            "correct_option_ids": [
+              1,
+              3
+            ],
+            "explanation": "",
+            "reviewed": false
+          }
+        ],
         "2026": [
           {
             "question": "Au cours de la cirrhose, le foie présente les caractéristiques suivantes :",
@@ -10702,6 +11048,25 @@
         ]
       },
       "lithogenèse vésiculaire": {
+        "2027": [
+          {
+            "question": "Concernant les calculs pigmentaires noirs :",
+            "options": [
+              "Ils sont riches en cholestérol",
+              "Ils sont favorisés par l'hémolyse chronique",
+              "Ils sont plus fréquents dans la cirrhose",
+              "Ils se forment principalement dans la vésicule biliaire",
+              "Ils sont radiotransparents dans tous les cas"
+            ],
+            "correct_option_ids": [
+              1,
+              2,
+              3
+            ],
+            "explanation": "",
+            "reviewed": false
+          }
+        ],
         "2026": [
           {
             "question": "Parmi ces complications, laquelle est liée à un risque élevé de cancer de la vésicule ?",
@@ -10893,6 +11258,26 @@
         ]
       },
       "cholécystite aigue lithiasique (cal)": {
+        "2027": [
+          {
+            "question": "À propos de la cholécystite aiguë lithiasique :",
+            "options": [
+              "Elle résulte le plus souvent d'une obstruction persistante du canal cystique",
+              "Le signe de Murphy échographique a une bonne valeur diagnostique",
+              "Une paroi vésiculaire > 4 mm est évocatrice",
+              "L'absence de calcul élimine le diagnostic",
+              "Une antibiothérapie probabiliste est souvent nécessaire"
+            ],
+            "correct_option_ids": [
+              0,
+              1,
+              2,
+              4
+            ],
+            "explanation": "",
+            "reviewed": false
+          }
+        ],
         "2025": [
           {
             "question": "Parmi les propositions suivantes cochez celles en rapport avec un tableau de cholécystite aigue :",
@@ -11206,6 +11591,38 @@
     },
     "Pancréas": {
       "pancréatites aiguës": {
+        "2027": [
+          {
+            "question": "Selon la classification internationale d'Atlanta révisée, la pancréatite aiguë bénigne est caractérisée par :",
+            "options": [
+              "La présence d'une défaillance d'organe transitoire.",
+              "L'absence de complications locales.",
+              "L'absence de défaillance d'organe.",
+              "La présence de complications locales (nécrose, pseudokyste)."
+            ],
+            "correct_option_ids": [
+              1,
+              2
+            ],
+            "explanation": "",
+            "reviewed": false
+          },
+          {
+            "question": "Dans la pancréatite aiguë, le syndrome de réponse inflammatoire systémique (SIRS)",
+            "options": [
+              "Est un score clinico-biologique.",
+              "Est un score clinico-biologique et radiologique.",
+              "Constitue un outil d'évaluation de la gravité de la pancréatite aiguë.",
+              "Est défini par l'association d'au moins trois critères."
+            ],
+            "correct_option_ids": [
+              0,
+              2
+            ],
+            "explanation": "",
+            "reviewed": false
+          }
+        ],
         "2026": [
           {
             "question": "Parmi les complications suivantes des pancréatites aiguës, lesquelles surviennent en phase initiale (< 1 semaine) ?",
@@ -12473,6 +12890,22 @@
     },
     "Troubles fonctionnels & malabsorption": {
       "syndrome de l'intestin irritable": {
+        "2027": [
+          {
+            "question": "Parmi les éléments suivants, lequel n'est PAS un signe d'alarme imposant une endoscopie rapide ?",
+            "options": [
+              "Un âge supérieur à 50 ans au début des symptômes.",
+              "Des selles impérieuses, matinales et postprandiales.",
+              "Des selles nocturnes.",
+              "Un antécédent familial de maladie inflammatoire chronique de l'intestin."
+            ],
+            "correct_option_ids": [
+              1
+            ],
+            "explanation": "",
+            "reviewed": false
+          }
+        ],
         "2026": [
           {
             "question": "Quel traitement est approprié dans le Syndrome de l'intestin irritable à dominante diarrhéique ?",
@@ -13018,6 +13451,140 @@
         ]
       },
       "maladie cœliaque": {
+        "2027": [
+          {
+            "question": "Une femme de 32 ans a une anémie ferriprive inexpliquée. Les IgA anti-transglutaminase sont négatives et les IgA totales sont effondrées. Quelle est la conduite à tenir ?",
+            "options": [
+              "Doser les IgG anti-transglutaminase ou les IgG anti-peptides déamidés de la gliadine.",
+              "Conclure à l'absence de maladie cœliaque.",
+              "Doser les IgA anti-endomysium.",
+              "Faire un typage HLA-DQ2/DQ8, dont la positivité confirme le diagnostic."
+            ],
+            "correct_option_ids": [
+              0
+            ],
+            "explanation": "",
+            "reviewed": false
+          },
+          {
+            "question": "Un patient suspect de maladie cœliaque suit un régime sans gluten depuis 3 mois de sa propre initiative ; sa sérologie est négative. Quelle attitude est la plus adaptée ?",
+            "options": [
+              "Écarter le diagnostic au vu de la sérologie négative.",
+              "Réintroduire le gluten avant de refaire la sérologie et les biopsies.",
+              "Faire les biopsies duodénales sans modifier le régime.",
+              "Maintenir le régime et considérer l'amélioration clinique comme une preuve diagnostique."
+            ],
+            "correct_option_ids": [
+              1
+            ],
+            "explanation": "",
+            "reviewed": false
+          },
+          {
+            "question": "Chez l'adulte, quelle est la présentation la plus fréquente de la maladie cœliaque ?",
+            "options": [
+              "La forme classique avec diarrhée chronique et stéatorrhée.",
+              "La forme silencieuse.",
+              "La sprue réfractaire.",
+              "La forme atypique, par exemple une anémie ferriprive isolée ou une ostéoporose précoce."
+            ],
+            "correct_option_ids": [
+              3
+            ],
+            "explanation": "",
+            "reviewed": false
+          },
+          {
+            "question": "Une patiente cœliaque suit un régime sans gluten depuis 9 mois. Elle reste symptomatique et ses IgA anti-transglutaminase restent positives. Quelle est la première étape ?",
+            "options": [
+              "Retenir une sprue réfractaire.",
+              "Débuter une corticothérapie.",
+              "Rechercher une consommation de gluten caché par une enquête diététique.",
+              "Faire un scanner à la recherche d'un lymphome."
+            ],
+            "correct_option_ids": [
+              2
+            ],
+            "explanation": "",
+            "reviewed": false
+          },
+          {
+            "question": "Concernant le suivi de la maladie cœliaque, quelle proposition est exacte ?",
+            "options": [
+              "La sérologie se contrôle à 6 et 12 mois, puis tous les ans.",
+              "Une biopsie duodénale de contrôle est recommandée à 3 mois.",
+              "un bilan de malabsorption.",
+              "Le régime peut être arrêté dès que la sérologie se négative."
+            ],
+            "correct_option_ids": [
+              0
+            ],
+            "explanation": "",
+            "reviewed": false
+          },
+          {
+            "question": "Quelles lésions histologiques appartiennent à la maladie cœliaque ?",
+            "options": [
+              "Une lymphocytose intra-épithéliale.",
+              "Des granulomes épithélioïdes.",
+              "Une bande collagène sous-épithéliale.",
+              "Une hyperplasie des cryptes."
+            ],
+            "correct_option_ids": [
+              0,
+              3
+            ],
+            "explanation": "",
+            "reviewed": false
+          },
+          {
+            "question": "Quelles présentations relèvent de la forme atypique de la maladie cœliaque chez l'adulte ?",
+            "options": [
+              "Une anémie ferriprive isolée.",
+              "Une ostéoporose précoce.",
+              "Des fausses couches répétées.",
+              "Des flushs cutanés."
+            ],
+            "correct_option_ids": [
+              0,
+              1,
+              2
+            ],
+            "explanation": "",
+            "reviewed": false
+          },
+          {
+            "question": "Devant une atrophie villositaire avec sérologie cœliaque négative, quels diagnostics faut-il évoquer ?",
+            "options": [
+              "Une maladie de Whipple.",
+              "Une rectocolite hémorragique.",
+              "Un lymphome intestinal.",
+              "Une giardiase."
+            ],
+            "correct_option_ids": [
+              0,
+              2,
+              3
+            ],
+            "explanation": "",
+            "reviewed": false
+          },
+          {
+            "question": "Concernant le régime sans gluten, quelles propositions sont exactes ?",
+            "options": [
+              "Il exclut le blé, l'orge et le seigle.",
+              "L'avoine est à éviter.",
+              "Le maïs et le riz sont à exclure.",
+              "Un accompagnement par un(e) diététicien(ne) est recommandé."
+            ],
+            "correct_option_ids": [
+              0,
+              3
+            ],
+            "explanation": "",
+            "reviewed": false
+          }
+        ],
         "2026": [
           {
             "question": "Dans la maladie cœliaque, on observe généralement :",
@@ -13564,6 +14131,96 @@
         ]
       },
       "diarrhées": {
+        "2027": [
+          {
+            "question": "Une infirmière de 34 ans présente une diarrhée aqueuse dont les caractéristiques varient d'un recueil à l'autre. Le bilan est normal, y compris une iléo-coloscopie avec biopsies étagées et les dosages hormonaux. Quelle hypothèse faut-il évoquer en priorité ?",
+            "options": [
+              "Une colite microscopique.",
+              "Un VIPome.",
+              "Un syndrome de l'intestin irritable.",
+              "Une pathomimie."
+            ],
+            "correct_option_ids": [
+              3
+            ],
+            "explanation": "",
+            "reviewed": false
+          },
+          {
+            "question": "Un homme de 48 ans a des selles impérieuses, matinales et postprandiales, contenant des aliments non digérés. Le test au rouge carmin est à 5 heures, la TSH est normale et l'examen trouve un nodule thyroïdien. Quel examen est le plus pertinent ?",
+            "options": [
+              "Le dosage du VIP (peptide vasoactif intestinal) plasmatique.",
+              "Les 5-HIAA urinaires (acide 5-hydroxyindolacétique).",
+              "La gastrinémie.",
+              "La calcitonine."
+            ],
+            "correct_option_ids": [
+              3
+            ],
+            "explanation": "",
+            "reviewed": false
+          },
+          {
+            "question": "Une patiente présente une stéatorrhée à 18 g par 24 heures, une élastase fécale effondrée, une sérologie cœliaque négative et des biopsies duodénales normales. Quel est le diagnostic le plus probable ?",
+            "options": [
+              "Une maladie cœliaque séronégative.",
+              "Une colite microscopique.",
+              "Une insuffisance pancréatique exocrine.",
+              "Une intolérance au lactose."
+            ],
+            "correct_option_ids": [
+              2
+            ],
+            "explanation": "",
+            "reviewed": false
+          },
+          {
+            "question": "Après une résection iléale terminale étendue, quelle association est la plus attendue ?",
+            "options": [
+              "Une carence en fer et une diarrhée osmotique.",
+              "Une carence isolée en folates.",
+              "Une hypercalcémie et une diarrhée motrice.",
+              "Une carence en vitamine B12 et une malabsorption des acides biliaires."
+            ],
+            "correct_option_ids": [
+              3
+            ],
+            "explanation": "",
+            "reviewed": false
+          },
+          {
+            "question": "Concernant la diarrhée osmotique, quelles propositions sont exactes ?",
+            "options": [
+              "Elle disparaît au jeûne.",
+              "Le trou osmotique fécal est supérieur à 100 mOsm/kg.",
+              "L'intolérance au lactose en est une cause.",
+              "Elle s'accompagne habituellement d'une hypokaliémie sévère."
+            ],
+            "correct_option_ids": [
+              0,
+              1,
+              2
+            ],
+            "explanation": "",
+            "reviewed": false
+          },
+          {
+            "question": "Quelles causes donnent une diarrhée de mécanisme sécrétoire ?",
+            "options": [
+              "La colite microscopique.",
+              "Le VIPome.",
+              "Le déficit en sucrase-isomaltase.",
+              "La malabsorption des acides biliaires."
+            ],
+            "correct_option_ids": [
+              0,
+              1,
+              3
+            ],
+            "explanation": "",
+            "reviewed": false
+          }
+        ],
         "2026": [
           {
             "question": "Une diarrhée qui s'améliore au jeûne évoque :",
@@ -14249,6 +14906,23 @@
     },
     "Urgences abdominales & traumatologie": {
       "appendicites aigues & diverticule de meckel": {
+        "2027": [
+          {
+            "question": "Dans l'appendicite aigue, en position iliaque droite, de I' adolescent :",
+            "options": [
+              "La douleur peut être épigastrique au début.",
+              "La flexion antalgique de la cuisse droite est pathognomonique.",
+              "Un toucher rectal non douloureux doit faire rejeter le diagnostic.",
+              "Il n'y a pas de parallélisme anatomo-clinique."
+            ],
+            "correct_option_ids": [
+              0,
+              3
+            ],
+            "explanation": "",
+            "reviewed": false
+          }
+        ],
         "2026": [
           {
             "question": "Le traitement de référence de l'appendicite aiguë non compliquée est :",
@@ -15396,6 +16070,67 @@
         ]
       },
       "péritonite": {
+        "2027": [
+          {
+            "question": "Dans la péritonite aiguë, la forme toxique est caractérisée par :",
+            "options": [
+              "Des signes locaux prédominants, sans signes généraux, avec un pronostic sombre.",
+              "Des signes locaux prédominants et peu de signes généraux, avec un bon pronostic.",
+              "Des signes généraux prédominants et peu de signes locaux, avec un pronostic sombre.",
+              "Des signes locaux prédominants, associés à des signes généraux, avec un bon pronostic."
+            ],
+            "correct_option_ids": [
+              2
+            ],
+            "explanation": "",
+            "reviewed": false
+          },
+          {
+            "question": "Dans la péritonite aiguë, les caractéristiques physiques de la contracture abdominale, ou « ventre de bois », sont :",
+            "options": [
+              "Douloureuse, généralisée, permanente, tonique et invincible.",
+              "Douloureuse, localisée, permanente, tonique et invincible.",
+              "Douloureuse, généralisée, paroxystique, tonique et invincible.",
+              "Aucune des réponses n'est juste."
+            ],
+            "correct_option_ids": [
+              0
+            ],
+            "explanation": "",
+            "reviewed": false
+          },
+          {
+            "question": "Parmi les diagnostics qui peuvent prêter à confusion avec un syndrome péritonéal, on citera :",
+            "options": [
+              "Une sténose serrée du pylore d'origine ulcéreuse.",
+              "Une névrose hystérique.",
+              "Un traumatisme du rachis",
+              "Une contusion de la paroi antérieure de l'abdomen."
+            ],
+            "correct_option_ids": [
+              1,
+              2,
+              3
+            ],
+            "explanation": "",
+            "reviewed": false
+          },
+          {
+            "question": "Parmi les affirmations suivantes sur les péritonites par perforation d'ulcère gastrique, citez celles qui sont exactes :",
+            "options": [
+              "Elles ont un début insidieux épigastrique.",
+              "Elles ont un début brutal épigastrique.",
+              "L'absence de pneumopéritoine permet d'infirmer le diagnostic",
+              "La fièvre est absente au début."
+            ],
+            "correct_option_ids": [
+              1,
+              3
+            ],
+            "explanation": "",
+            "reviewed": false
+          }
+        ],
         "2026": [
           {
             "question": "Le traitement de la péritonite primitive (spontanée) est principalement :",
@@ -16936,6 +17671,50 @@
         ]
       },
       "traumatisme de l'abdomen": {
+        "2027": [
+          {
+            "question": "En cas de traumatisme rénal :",
+            "options": [
+              "Hématurie est toujours présente",
+              "Uroscanner est l'examen de référence",
+              "Traitement chirurgical est toujours indiqué",
+              "Embolisation n'est jamais indiquée"
+            ],
+            "correct_option_ids": [
+              1
+            ],
+            "explanation": "",
+            "reviewed": false
+          },
+          {
+            "question": "Le principe de « Damage control resuscitation » consiste à :",
+            "options": [
+              "Minimiser le temps chirurgical",
+              "Privilégier la réparation anatomique",
+              "Maintenir les fonctions vitales",
+              "Surveiller après Golden Hour"
+            ],
+            "correct_option_ids": [
+              2
+            ],
+            "explanation": "",
+            "reviewed": false
+          },
+          {
+            "question": "En cas de traumatisme du diaphragme :",
+            "options": [
+              "Cause une hernie intrathoracique des organes abdominaux",
+              "Touche plus la coupole droite que gauche",
+              "Ne présente aucune conséquence physiopathologique",
+              "Ne s'accompagne jamais de lésions viscérales"
+            ],
+            "correct_option_ids": [
+              0
+            ],
+            "explanation": "",
+            "reviewed": false
+          }
+        ],
         "2026": [
           {
             "question": "Parmi les éléments suivants, lequel évoque une contusion pancréatique ?",
