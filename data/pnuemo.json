@@ -2,6 +2,20 @@
   "module": "🫁 Pneumologie",
   "lessons": {
     "Abcès pulmonaire": {
+      "2027": [
+        {
+          "question": "À l'imagerie thoracique l'abcès pulmonaire apparait comme :",
+          "options": [
+            "Hyperclarté avasculaire.",
+            "Image hydroaérique avec niveau horizontal.",
+            "Opacité dense homogène qui occupe tout l'hémithorax.",
+            "Infiltrat micronodulaire bilatéral."
+          ],
+          "correct_option_ids": [
+            1
+          ]
+        }
+      ],
       "2026": [
         {
           "question": "L'abcès pulmonaire :",
@@ -532,6 +546,65 @@
       ]
     },
     "Asthme bronchique": {
+      "2027": [
+        {
+          "question": "L'asthme est une maladie respiratoire hétérogène caractérisée :",
+          "options": [
+            "Une inflammatoire chronique",
+            "Une hyperréactivité bronchique (HRB)",
+            "Une obstruction bronchique",
+            "Affecte des individus de tous âges"
+          ],
+          "correct_option_ids": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "question": "L'asthme T2-high médie par l'inflammation type 2 (IL4, 5, 13) et les biomarqueurs de cette inflammation sont :",
+          "options": [
+            "Dosage de FeNO",
+            "Dosage des IgE",
+            "Dosage du taux des éosinophiles",
+            "Dosage de DLCO"
+          ],
+          "correct_option_ids": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "question": "Les signes de lutte qui sont associés l'exacerbation de l'asthme sont :",
+          "options": [
+            "Parle avec des phrases",
+            "Préfère la position assise qu'allongée",
+            "FC > 120/min",
+            "SpO2 < 95 % en AA"
+          ],
+          "correct_option_ids": [
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "question": "Un asthmatique est non-contrôlé s'il présente :",
+          "options": [
+            "Symptômes diurne > 2 / sem",
+            "Limitation des activités",
+            "Pas de réveil nocturne",
+            "Nécessité de BCA > 2 / sem"
+          ],
+          "correct_option_ids": [
+            0,
+            1,
+            3
+          ]
+        }
+      ],
       "2026": [
         {
           "question": "La prise en charge immédiate d'une crise d'asthme sévère doit comprendre :",
@@ -1577,6 +1650,44 @@
       ]
     },
     "Broncho-pneumopathies-chroniques-obstructives (BPCO)": {
+      "2027": [
+        {
+          "question": "Quel est le principal facteur de risque de la BPCO ?",
+          "options": [
+            "Le tabagisme actif",
+            "Le tabagisme passif",
+            "Le déficit en alpha-1 antitrypsine",
+            "Les infections respiratoires de l'enfance"
+          ],
+          "correct_option_ids": [
+            0
+          ]
+        },
+        {
+          "question": "Quel critère spirométrique confirme le diagnostic de BPCO ?",
+          "options": [
+            "VEMS/CVF < 0,70 après bronchodilatateur",
+            "CVF < 80 % de la valeur théorique",
+            "VEMS/CVF > 0,70 après bronchodilatateur",
+            "Augmentation du VEMS > 12 % et 200 mL après bronchodilatateur"
+          ],
+          "correct_option_ids": [
+            0
+          ]
+        },
+        {
+          "question": "Quel est le symptôme le plus évocateur de la BPCO évoluée ?",
+          "options": [
+            "Des douleurs thoraciques à l'inspiration",
+            "Une fièvre prolongée",
+            "Une toux productive chronique",
+            "Une dyspnée d'effort progressive"
+          ],
+          "correct_option_ids": [
+            3
+          ]
+        }
+      ],
       "2026": [
         {
           "question": "Parmi les caractéristiques concernant le syndrome ventilatoire obstructif, quelle est la réponse inexacte ?",
@@ -2765,6 +2876,60 @@
       ]
     },
     "Cancer bronchique & cancer secondaire du poumon": {
+      "2027": [
+        {
+          "question": "La ponction biopsie transthoracique dans le cancer bronchique :",
+          "options": [
+            "Peut-être effectuer même en cas de troubles de la coagulation.",
+            "Indiquée pour les tumeurs périphériques inaccessibles à la fibroscopie.",
+            "Permet de faire des biopsies des éperons de divisions",
+            "Permet de faire des biopsies transbronchiques"
+          ],
+          "correct_option_ids": [
+            1
+          ]
+        },
+        {
+          "question": "L'étude morphologique, histochimique et immunomarquage permet de classer les CBNPC en :",
+          "options": [
+            "Adénocarcinome (ADK)",
+            "Pneumoblastomes",
+            "Carcinomes à grandes cellules",
+            "Carcinome épidermoïde"
+          ],
+          "correct_option_ids": [
+            0,
+            2,
+            3
+          ]
+        },
+        {
+          "question": "L'adénocarcinome est une tumeur :",
+          "options": [
+            "Mésenchymateuse développée à partir des tissus conjonctifs de soutien",
+            "Épithéliale maligne avec différenciation glandulaire.",
+            "Reconnue par la présence de mucosécrétion",
+            "Préférentiellement de localisation proximale"
+          ],
+          "correct_option_ids": [
+            1,
+            2
+          ]
+        },
+        {
+          "question": "Sont des images radiologiques évocatrices de cancer pulmonaire primitif :",
+          "options": [
+            "Pneumothorax",
+            "Opacité excavée à parois épaisses et limites internes anfractueuse",
+            "Opacité hilaire à limites externes irrégulières spéculé",
+            "Un rayon de miel"
+          ],
+          "correct_option_ids": [
+            1,
+            2
+          ]
+        }
+      ],
       "2026": [
         {
           "question": "Les sites métastatiques les plus fréquents du cancer bronchique primitif sont :",
@@ -3546,6 +3711,48 @@
       ]
     },
     "Diagnostic des miliaires pulmonaires et tuberculeuses": {
+      "2027": [
+        {
+          "question": "Les caractéristiques d'une tuberculose extra-pulmonaires :",
+          "options": [
+            "Paucibacillaire et non contagieuse.",
+            "Localisation souvent ganglionnaire et pleurale.",
+            "Disséminations par voie lymphatique et sanguine.",
+            "Le diagnostic de certitude fait par des signes de présomption."
+          ],
+          "correct_option_ids": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "question": "Parmi les localisations suivantes de la tuberculose, laquelle est considérée comme une forme commune :",
+          "options": [
+            "Méningite.",
+            "Péricardite.",
+            "Mal de Pott.",
+            "Pleurésie."
+          ],
+          "correct_option_ids": [
+            3
+          ]
+        },
+        {
+          "question": "Quelles sont les formes sévères de la tuberculose extra-pulmonaire :",
+          "options": [
+            "Tuberculose ostéoarticulaire.",
+            "Méningite.",
+            "Tuberculose rénale.",
+            "Mal de Pott."
+          ],
+          "correct_option_ids": [
+            1,
+            2,
+            3
+          ]
+        }
+      ],
       "2026": [
         {
           "question": "Quelle est la forme de tuberculose extra-pulmonaire la plus fréquente parmi toutes ces localisations :",
@@ -3959,6 +4166,50 @@
       ]
     },
     "Dilatation des branches (DDB)": {
+      "2027": [
+        {
+          "question": "Les complications possibles des DDB sont :",
+          "options": [
+            "Les exacerbations infectieuses aiguës.",
+            "Les hémoptysies graves.",
+            "L'insuffisance respiratoire chronique.",
+            "L'aspergillome intracavitaire."
+          ],
+          "correct_option_ids": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "question": "Concernant le cercle vicieux de Cole :",
+          "options": [
+            "Il débute souvent par une agression infectieuse respiratoire sévère.",
+            "Il comporte une altération de la clairance mucociliaire.",
+            "Il entraîne une colonisation bactérienne persistante.",
+            "Il aboutit à une régénération complète de la paroi bronchique."
+          ],
+          "correct_option_ids": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "question": "Concernant le traitement des DDB :",
+          "options": [
+            "La kinésithérapie de drainage bronchique constitue un élément central du traitement.",
+            "L'antibiothérapie au long cours est indiquée devant chaque exacerbation même elle est légère.",
+            "L'antibiothérapie est adaptée aux résultats de l'antibiogramme.",
+            "Les corticoïdes inhalés sont systématiquement indiqués chez tous les patients."
+          ],
+          "correct_option_ids": [
+            0,
+            2
+          ]
+        }
+      ],
       "2026": [
         {
           "question": "L'option thérapeutique de choix dans le traitement de la dilatation des bronches est :",
@@ -4681,6 +4932,47 @@
       ]
     },
     "Embolie pulmonaire": {
+      "2027": [
+        {
+          "question": "L'embolie pulmonaire est :",
+          "options": [
+            "Une obstruction progressive d'une artère pulmonaire toujours spontanément réversible",
+            "Une obstruction brusque partielle d'une ou plusieurs artères pulmonaires",
+            "Une obstruction d'une veine pulmonaire par un embole",
+            "Une obstruction brusque totale, d'une ou plusieurs artères pulmonaires"
+          ],
+          "correct_option_ids": [
+            1,
+            3
+          ]
+        },
+        {
+          "question": "L'aspect de l'ECG de l'EP :",
+          "options": [
+            "Aspect normal",
+            "Aspect de S1Q3",
+            "Sous décalage ST systématisé dans les dérivations gauche",
+            "T négative concordante au niveau de toute les dérivations."
+          ],
+          "correct_option_ids": [
+            0,
+            1
+          ]
+        },
+        {
+          "question": "L'embolie pulmonaire est dite proximale si elle de localise dans :",
+          "options": [
+            "L'artère pulmonaire droite",
+            "La veine pulmonaire gauche",
+            "Les artères bronchiques",
+            "Le tronc artériel pulmonaire"
+          ],
+          "correct_option_ids": [
+            0,
+            3
+          ]
+        }
+      ],
       "2026": [
         {
           "question": "Une embolie pulmonaire peut être éliminée devant l'un des éléments suivants, lequel ?",
@@ -4823,6 +5115,44 @@
       ]
     },
     "Emphysème pulmonaire": {
+      "2027": [
+        {
+          "question": "Quelle est la définition de l'emphysème pulmonaire ?",
+          "options": [
+            "Un épanchement d'air dans la cavité pleurale.",
+            "Une inflammation aiguë des bronches avec hypersécrétion.",
+            "Une fibrose des parois alvéolaires avec syndrome restrictif.",
+            "Une dilatation permanente des espaces aériens distaux avec destruction des parois alvéolaires"
+          ],
+          "correct_option_ids": [
+            3
+          ]
+        },
+        {
+          "question": "Quel type d'emphysème est caractéristique du déficit en alpha-1 antitrypsine ?",
+          "options": [
+            "Emphysème cicatriciel",
+            "Emphysème panlobulaire",
+            "Emphysème centrolobulaire",
+            "Emphysème paraseptal"
+          ],
+          "correct_option_ids": [
+            1
+          ]
+        },
+        {
+          "question": "Quel élément de l'examen clinique est évocateur d'un emphysème évolué ?",
+          "options": [
+            "Crépitants fins bilatéraux aux bases.",
+            "Matité à la percussion et augmentation des vibrations vocales.",
+            "Thorax en tonneau, hypersonorité et murmure vésiculaire diminué.",
+            "Souffle tubaire et bronchophonie"
+          ],
+          "correct_option_ids": [
+            2
+          ]
+        }
+      ],
       "2026": [
         {
           "question": "Quelles sont les anomalies radiologiques rencontrées dans l'emphysème pulmonaire ?",
@@ -5604,6 +5934,44 @@
       ]
     },
     "Insuffisance respiratoire chronique (IRC)": {
+      "2027": [
+        {
+          "question": "L'insuffisance respiratoire chronique (IRC) est définie par :",
+          "options": [
+            "Une PaO2 < 70 mmHg en air ambiant, et à l'état stable",
+            "Une PaCO2 > 45 mmHg isolée",
+            "Une SpO2 < 95 % après un effort",
+            "Une dyspnée présente depuis plus de trois mois"
+          ],
+          "correct_option_ids": [
+            0
+          ]
+        },
+        {
+          "question": "Une IRC est dite grave lorsque la PaO2 est :",
+          "options": [
+            "Inférieure à 80 mmHg",
+            "Inférieure à 70 mmHg",
+            "Inférieure à 60 mmHg",
+            "Supérieure à 60 mmHg"
+          ],
+          "correct_option_ids": [
+            2
+          ]
+        },
+        {
+          "question": "L'IRC hypoxémique correspond à :",
+          "options": [
+            "Une PaO2 normale avec PaCO2 élevée",
+            "Une PaO2 abaissée avec PaCO2 normale ou diminuée",
+            "Une PaO2 et une PaCO2 élevées",
+            "Une PaO2 abaissée obligatoirement associée à une PaCO2 élevée"
+          ],
+          "correct_option_ids": [
+            1
+          ]
+        }
+      ],
       "2026": [
         {
           "question": "Une patiente âgée de 30 ans présente une déformation thoracique de type cyphoscoliose sévère. La gazométrie objective une PaO2 < 70 mmHg avec une hypercapnie. Quel est le mécanisme de cette hypoxie ?",
@@ -5898,6 +6266,44 @@
       ]
     },
     "Kyste hydatique du poumon": {
+      "2027": [
+        {
+          "question": "Un patient âgé de 28 ans ; berger ; tabagique à 10 PA ; sans antécédents pathologiques ; qui présente depuis trois mois des douleurs thoraciques droites associées à une toux sèche ; l'examen physique est sans particularités ; la radiographie thoracique montre une opacité ovalaire homogène lobaire inférieure droite de 5 cm de grand axe, de tonalité hydrique à limites nettes. Question : quel est le diagnostic le plus probable de cette opacité ?",
+          "options": [
+            "Cancer bronchique",
+            "Kyste hydatique",
+            "Abcès pulmonaire",
+            "Pleurésie enkystée"
+          ],
+          "correct_option_ids": [
+            1
+          ]
+        },
+        {
+          "question": "Un patient âgé de 28 ans ; berger ; tabagique à 10 PA ; sans antécédents pathologiques ; qui présente depuis trois mois des douleurs thoraciques droites associées à une toux sèche ; l'examen physique est sans particularités ; la radiographie thoracique montre une opacité ovalaire homogène lobaire inférieure droite de 5 cm de grand axe, de tonalité hydrique à limites nettes. Question : quel est l'examen à demander dans le cadre du bilan d'extension de la maladie ?",
+          "options": [
+            "Échographie thoraco-abdominale",
+            "Ponction pleurale",
+            "IDR à la tuberculine",
+            "Scintigraphie pulmonaire"
+          ],
+          "correct_option_ids": [
+            0
+          ]
+        },
+        {
+          "question": "Un patient âgé de 28 ans ; berger ; tabagique à 10 PA ; sans antécédents pathologiques ; qui présente depuis trois mois des douleurs thoraciques droites associées à une toux sèche ; l'examen physique est sans particularités ; la radiographie thoracique montre une opacité ovalaire homogène lobaire inférieure droite de 5 cm de grand axe, de tonalité hydrique à limites nettes. Question : quelle est votre attitude thérapeutique ?",
+          "options": [
+            "Chimiothérapie de première ligne",
+            "Traitement antibiotique",
+            "Traitement chirurgical",
+            "Bronchodilatateurs + corticoïdes"
+          ],
+          "correct_option_ids": [
+            2
+          ]
+        }
+      ],
       "2026": [
         {
           "question": "Le kyste hydatique atteint le poumon après :",
@@ -6560,6 +6966,46 @@
       ]
     },
     "Les infections respiratoires aiguës": {
+      "2027": [
+        {
+          "question": "Les virus peuvent être impliquer dans la survenue des infections respiratoires, lequel(s) est (sont) considéré(s) comme un(des) virus émergeants :",
+          "options": [
+            "Virus respiratoire syncytial.",
+            "Virus parainfluenza.",
+            "Coronavirus du syndrome respiratoire MERS-Cov/2012.",
+            "Coronavirus 229E."
+          ],
+          "correct_option_ids": [
+            2
+          ]
+        },
+        {
+          "question": "Quelles sont les stratégies thérapeutiques validées pour le traitement de la Covid 19 :",
+          "options": [
+            "Antibiotiques.",
+            "Anticoagulation préventive ou curative.",
+            "Diurétiques.",
+            "Corticoïdes dans les formes graves."
+          ],
+          "correct_option_ids": [
+            1,
+            3
+          ]
+        },
+        {
+          "question": "Quels sont parmi les éléments suivants, les deux éléments les plus évocateurs du diagnostic de Covid 19 chez une personne qui consulte pour une toux fébrile ?",
+          "options": [
+            "Fièvre supérieure à 39 °C.",
+            "Anosmie et agueusie.",
+            "Images pulmonaires en verre dépoli multifocales et périphériques à la TDM thoracique.",
+            "Une PCR Sars-COV2 nasopharyngé positive."
+          ],
+          "correct_option_ids": [
+            2,
+            3
+          ]
+        }
+      ],
       "2026": [
         {
           "question": "Le tableau radio-clinique de la bronchite aiguë est caractérisé par :",
@@ -7570,6 +8016,44 @@
       ]
     },
     "Pleurésies": {
+      "2027": [
+        {
+          "question": "Selon les critères de Light, un épanchement pleural est considéré comme un exsudat lorsque :",
+          "options": [
+            "Le taux de protides pleuraux est inférieur à 25 g/L.",
+            "Le taux de protides pleuraux est compris entre 25 et 35 g/L sans autre anomalie biologique.",
+            "Le taux de protides pleuraux est supérieur à 35 g/L.",
+            "Le taux de protides pleuraux est inférieur à 20 g/L."
+          ],
+          "correct_option_ids": [
+            2
+          ]
+        },
+        {
+          "question": "À l'examen physique d'un patient présentant une pleurésie liquidienne, on retrouve :",
+          "options": [
+            "Une augmentation des vibrations vocales.",
+            "Une matité à la percussion.",
+            "Une augmentation du murmure vésiculaire.",
+            "Une sonorité tympanique à la percussion."
+          ],
+          "correct_option_ids": [
+            1
+          ]
+        },
+        {
+          "question": "En cas d'échec du traitement standard d'une pleurésie purulente cloisonnée, quelle stratégie thérapeutique est à envisager ?",
+          "options": [
+            "Arrêt de l'antibiothérapie.",
+            "Recours à une corticothérapie intrapleurale.",
+            "Thérapie enzymatique intrapleurale associant tPA et DNase ou traitement chirurgical par vidéo thoracoscopie.",
+            "Abstention thérapeutique et surveillance radiologique seule."
+          ],
+          "correct_option_ids": [
+            2
+          ]
+        }
+      ],
       "2026": [
         {
           "question": "Les signes cliniques de la pleurésie séro-fibrineuse comportent :",
@@ -9162,6 +9646,44 @@
       ]
     },
     "Pneumopathies bactériennes (pneumonies) et virales": {
+      "2027": [
+        {
+          "question": "Quel critère ne fait pas partie du score CRB-65 utilisé pour évaluer la gravité d'une pneumonie communautaire en ambulatoire ?",
+          "options": [
+            "Confusion mentale récente",
+            "Fréquence respiratoire ≥ 30 cycles/min",
+            "Température ≥ 39 °C",
+            "Pression artérielle systolique < 90 mmHg ou diastolique ≤ 60 mmHg (et âge ≥ 65 ans)"
+          ],
+          "correct_option_ids": [
+            2
+          ]
+        },
+        {
+          "question": "Parmi les propositions suivantes, laquelle oriente le plus vers une pneumonie à germe atypique (Mycoplasma pneumoniae ou Chlamydophila pneumoniae) chez un adulte jeune ?",
+          "options": [
+            "Début brutal avec frissons solennels et point de côté thoracique franc",
+            "Début progressif précédé d'une rhino-pharyngite, toux sèche quinteuse et contexte épidémique",
+            "Expectorations rouillées dès les premières heures et herpès labial",
+            "Opacité lobaire systématisée dense et homogène avec bronchogramme aérien franc"
+          ],
+          "correct_option_ids": [
+            1
+          ]
+        },
+        {
+          "question": "Quel examen d'imagerie est recommandé en première intention pour confirmer le diagnostic de pneumonie aiguë communautaire (PAC) ?",
+          "options": [
+            "Scanner thoracique avec injection de produit de contraste",
+            "IRM thoracique",
+            "Radiographie thoracique de face (et de profil si nécessaire)",
+            "Scintigraphie pulmonaire de ventilation-perfusion"
+          ],
+          "correct_option_ids": [
+            2
+          ]
+        }
+      ],
       "2026": [
         {
           "question": "Un sujet âgé de 58 ans éthylo-tabagique se présente aux urgences pour un syndrome fébrile et crachats hémoptoïques + AEG et opacité dense à limite inférieure bombante. Le diagnostic le plus probable :",
@@ -11167,6 +11689,51 @@
       ]
     },
     "Question de synthèse et pollution": {
+      "2027": [
+        {
+          "question": "Parmi les principaux polluants de l'air extérieur figurent :",
+          "options": [
+            "Le dioxyde d'azote.",
+            "Le dioxyde de soufre.",
+            "Les composés organiques volatils.",
+            "Les particules en suspension."
+          ],
+          "correct_option_ids": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "question": "Concernant les particules en suspension :",
+          "options": [
+            "Les PM10 ont un diamètre aérodynamique supérieur à 10 µm.",
+            "Les PM2,5 ont un diamètre aérodynamique inférieur à 2,5 µm.",
+            "Les PM0,1 ne sont pas des particules ultrafines.",
+            "Les particules secondaires peuvent se former dans l'atmosphère par réactions chimiques."
+          ],
+          "correct_option_ids": [
+            1,
+            3
+          ]
+        },
+        {
+          "question": "Les mécanismes d'action des polluants respiratoires comprennent :",
+          "options": [
+            "Le dépassement des défenses respiratoires.",
+            "Le stress oxydatif.",
+            "L'inflammation bronchique.",
+            "L'altération de l'immunité et du microbiome."
+          ],
+          "correct_option_ids": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      ],
       "2026": [
         {
           "question": "La pollution :",
@@ -11888,6 +12455,46 @@
       ]
     },
     "Syndrome & tumeurs du médiastin": {
+      "2027": [
+        {
+          "question": "La radiographie du thorax vous montre une opacité arrondie de la partie postérieure du médiastin. De quoi peut-il s'agir ?",
+          "options": [
+            "Une adénomégalie",
+            "Un kyste pleuro-péricardique",
+            "Un goître",
+            "Une tumeur nerveuse"
+          ],
+          "correct_option_ids": [
+            2,
+            3
+          ]
+        },
+        {
+          "question": "Quel(s) diagnostic(s) différentiel(s) pouvez-vous évoquer devant des polyadénopathies médiastinales ?",
+          "options": [
+            "Thymome",
+            "Lymphome",
+            "Sarcoïdose",
+            "Neuroblastome"
+          ],
+          "correct_option_ids": [
+            1,
+            2
+          ]
+        },
+        {
+          "question": "Parmi les signes suivants un seul n'est pas observé en cas de thymome ?",
+          "options": [
+            "Une myasthénie",
+            "Un syndrome cave supérieur",
+            "Une paralysie récurrentielle",
+            "Une opacité radiologique du médiastin antérieur sur la vue de face"
+          ],
+          "correct_option_ids": [
+            2
+          ]
+        }
+      ],
       "2026": [
         {
           "question": "La démarche diagnostique devant la découverte d'adénopathies médiastinales : (une seule réponse)",
@@ -12548,6 +13155,44 @@
       ]
     },
     "Syndrome d'apnée obstructive du sommeil (SAOS)": {
+      "2027": [
+        {
+          "question": "Une apnée obstructive est définie par :",
+          "options": [
+            "Un arrêt du flux aérien pendant au moins 5 secondes sans effort respiratoire",
+            "Un arrêt du flux aérien pendant plus de 10 secondes avec persistance de l'effort respiratoire",
+            "Une réduction du flux aérien de 30 % pendant 5 secondes",
+            "Une désaturation isolée sans modification du flux aérien"
+          ],
+          "correct_option_ids": [
+            1
+          ]
+        },
+        {
+          "question": "Une apnée centrale correspond à :",
+          "options": [
+            "Un arrêt du débit aérien avec persistance des efforts ventilatoires",
+            "Une réduction du débit aérien associée à un ronflement",
+            "Un arrêt du débit aérien pendant au moins 10 secondes avec absence d'efforts ventilatoires",
+            "Une obstruction nasale isolée"
+          ],
+          "correct_option_ids": [
+            2
+          ]
+        },
+        {
+          "question": "L'examen de première intention en cas de suspicion de SAHOS est :",
+          "options": [
+            "La radiographie thoracique",
+            "La polygraphie ventilatoire",
+            "Le scanner thoracique",
+            "L'électrocardiogramme"
+          ],
+          "correct_option_ids": [
+            1
+          ]
+        }
+      ],
       "2026": [
         {
           "question": "Une apnée obstructive est définie par :",
@@ -12794,6 +13439,44 @@
       ]
     },
     "Syndrome interstitiel": {
+      "2027": [
+        {
+          "question": "L'interstitium pulmonaire comprend notamment :",
+          "options": [
+            "Le tissu conjonctif des axes broncho-vasculaires",
+            "Le tissu conjonctif sous-pleural",
+            "Les septa interlobulaires et inter-alvéolaires",
+            "Les trois propositions"
+          ],
+          "correct_option_ids": [
+            3
+          ]
+        },
+        {
+          "question": "Selon le cours, les PID constituent :",
+          "options": [
+            "Un groupe de moins de 10 maladies",
+            "Un groupe hétérogène de plus de 200 affections",
+            "Une seule maladie d'origine infectieuse",
+            "Un groupe exclusivement professionnel"
+          ],
+          "correct_option_ids": [
+            1
+          ]
+        },
+        {
+          "question": "Parmi les causes connues de PID subaiguë ou chronique, on retrouve :",
+          "options": [
+            "Les PID au cours des connectivites",
+            "Les pneumopathies d'hypersensibilité",
+            "Les pneumopathies médicamenteuses et les pneumoconioses",
+            "Les trois propositions"
+          ],
+          "correct_option_ids": [
+            3
+          ]
+        }
+      ],
       "2026": [
         {
           "question": "Au cours d'une pneumopathie infiltrante diffuse, l'exploration fonctionnelle respiratoire montre :",
@@ -12895,6 +13578,50 @@
       ]
     },
     "Tabagisme": {
+      "2027": [
+        {
+          "question": "Concernant le tabagisme, quelles propositions sont exactes ?",
+          "options": [
+            "Il constitue une cause majeure évitable de morbidité et de mortalité.",
+            "Ses effets sont limités à l'appareil respiratoire.",
+            "Il est associé à plusieurs cancers.",
+            "Il augmente le risque de maladies cardiovasculaires."
+          ],
+          "correct_option_ids": [
+            0,
+            2,
+            3
+          ]
+        },
+        {
+          "question": "La fumée du tabac :",
+          "options": [
+            "Contient de nombreuses substances chimiques toxiques.",
+            "La nicotine participe à la dépendance.",
+            "Le monoxyde de carbone réduit la capacité du sang à transporter l'oxygène.",
+            "Les goudrons sont totalement inoffensifs."
+          ],
+          "correct_option_ids": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "question": "La dépendance tabagique :",
+          "options": [
+            "La nicotine joue un rôle central dans la dépendance.",
+            "La dépendance peut être à la fois physique, psychologique et comportementale.",
+            "Le nombre de cigarettes fumées est le seul élément permettant de l'évaluer.",
+            "Le délai entre le réveil et la première cigarette peut être un indicateur de dépendance."
+          ],
+          "correct_option_ids": [
+            0,
+            1,
+            3
+          ]
+        }
+      ],
       "2026": [
         {
           "question": "Les risques du tabagisme pour la santé incluent :",
@@ -14241,6 +14968,89 @@
       ]
     },
     "Tuberculose pulmonaire commune et primo-infection tuberculeuse": {
+      "2027": [
+        {
+          "question": "La tuberculose pulmonaire :",
+          "options": [
+            "Est une maladie infectieuse d'origine bactérienne",
+            "Est due à Mycobacterium tuberculosis ou bacille de Koch.",
+            "Est une maladie à déclaration obligatoire.",
+            "Représente 70 à 80 % des localisations viscérales."
+          ],
+          "correct_option_ids": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "question": "L'agent causal de la tuberculose pulmonaire est :",
+          "options": [
+            "Le mycobacterium tuberculosis appartient au complexe Mycobacterium.",
+            "Un bacille aérobie strict.",
+            "Un bacille acido-alcoolo-résistant.",
+            "Un bacille à multiplication rapide, en quelques minutes."
+          ],
+          "correct_option_ids": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "question": "La transmission de la tuberculose pulmonaire :",
+          "options": [
+            "Est strictement interhumaine.",
+            "Implique l'inhalation de gouttelettes contenant le bacille.",
+            "Se fait principalement par l'eau contaminée.",
+            "A comme source les malades bacillifères."
+          ],
+          "correct_option_ids": [
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "question": "La tuberculose latente est :",
+          "options": [
+            "Dépistée par radiographie du thorax.",
+            "Dépistée par l'IDR à la tuberculine.",
+            "Confirmée par la présence de BAAR dans les crachats.",
+            "Confirmée par la présence de granulome avec nécrose caséeuse."
+          ],
+          "correct_option_ids": [
+            1
+          ]
+        },
+        {
+          "question": "Dans la primo-infection tuberculeuse (PIT) :",
+          "options": [
+            "Le diagnostic est bactériologique.",
+            "La forme latente est la plus fréquente.",
+            "Le passage à la tuberculose maladie peut se faire par voie hématogène.",
+            "Nécessite toujours un traitement curatif."
+          ],
+          "correct_option_ids": [
+            1,
+            2
+          ]
+        },
+        {
+          "question": "La vaccination au BCG :",
+          "options": [
+            "Réalise une primo-infection artificielle.",
+            "Empêche la contagion tuberculeuse.",
+            "Protège contre la miliaire tuberculeuse.",
+            "Induit des anticorps sériques protecteurs durant toute la vie."
+          ],
+          "correct_option_ids": [
+            0,
+            2
+          ]
+        }
+      ],
       "2026": [
         {
           "question": "Quel(s) élément(s) parmi les suivants oriente(nt) vers une tuberculose pulmonaire ?",
