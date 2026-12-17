@@ -2,6 +2,45 @@
   "module": "🧠 Neurologie",
   "lessons": {
     "Accidents vasculaires cérébraux (AVC)": {
+      "2027": [
+        {
+          "question": "Quel est le délai théorique pour proposer une thrombolyse en cas d'AVC ischémique :",
+          "options": [
+            "03 heures",
+            "03 heures et 30 minutes",
+            "04 heures",
+            "04 heures et 30 minutes"
+          ],
+          "correct_option_ids": [
+            3
+          ]
+        },
+        {
+          "question": "Lesquels de ces symptômes évoquent un AIT dans le territoire carotidien :",
+          "options": [
+            "Cécité monoculaire",
+            "Un syndrome alterne",
+            "Vertige rotatoire",
+            "Une aphasie"
+          ],
+          "correct_option_ids": [
+            0,
+            3
+          ]
+        },
+        {
+          "question": "Parmi ces facteurs de risque, quel est celui dont le risque relatif est le plus élevé pour les accidents vasculaires cérébraux :",
+          "options": [
+            "Tabagisme",
+            "Hypertension artérielle",
+            "Obésité",
+            "Hypercholestérolémie"
+          ],
+          "correct_option_ids": [
+            1
+          ]
+        }
+      ],
       "2026": [
         {
           "question": "Le traitement de l'infarctus cérébral à la phase aigüe comprend :",
@@ -1042,6 +1081,20 @@
       ]
     },
     "Coma": {
+      "2027": [
+        {
+          "question": "Lors d'un coma, l'existence de sueurs profuses et d'un signe de Babinski bilatéral doit faire évoquer :",
+          "options": [
+            "Un coma acidocétosique",
+            "Un coma éthylique",
+            "Un coma barbiturique",
+            "Un coma hypoglycémique"
+          ],
+          "correct_option_ids": [
+            3
+          ]
+        }
+      ],
       "2026": [
         {
           "question": "Lors d'un coma, l'existence de sueurs profuses et d'un signe de Babinski bilatéral doit faire évoquer :",
@@ -1100,6 +1153,33 @@
       ]
     },
     "Compressions médullaires lentes (CML)": {
+      "2027": [
+        {
+          "question": "Dans quelles localisations une compression médullaire peut-elle s'accompagner d'un syndrome de Claude-Bernard-Horner ?",
+          "options": [
+            "Les atteintes dorsales intramédullaires basses (D11, D12)",
+            "Les atteintes dorsales extra médullaires basses (D12, L1)",
+            "Les atteintes cervicales hautes (C1, C2)",
+            "Les atteintes cervicales basses (C8, D1)"
+          ],
+          "correct_option_ids": [
+            3
+          ]
+        },
+        {
+          "question": "Dans la compression médullaire lente :",
+          "options": [
+            "Des troubles sensitifs atteignant les mamelons signent une atteinte de niveau D6 (6e racine dorsale)",
+            "Parmi les causes intradurales extra médullaires on trouve le méningiome qui touche plus souvent les femmes",
+            "Elle impose la réalisation en urgence d'une ponction lombaire",
+            "Elle impose la réalisation en urgence d'une IRM"
+          ],
+          "correct_option_ids": [
+            1,
+            3
+          ]
+        }
+      ],
       "2023": [
         {
           "question": "Dans le contexte clinique des compressions médullaires lentes :",
@@ -1320,6 +1400,20 @@
       ]
     },
     "Céphalées & algies cranio-faciales": {
+      "2027": [
+        {
+          "question": "Une algie vasculaire de la face :",
+          "options": [
+            "S'observe essentiellement chez la femme âgée",
+            "Est toujours bilatérale",
+            "Peut s'accompagner de phénomènes vasomoteurs faciaux",
+            "Est provoquée par la stimulation d'une zone gâchette"
+          ],
+          "correct_option_ids": [
+            2
+          ]
+        }
+      ],
       "2026": [
         {
           "question": "Une algie vasculaire de la face :",
@@ -2115,6 +2209,22 @@
       ]
     },
     "Dystrophies musculaires progressives": {
+      "2027": [
+        {
+          "question": "La myopathie de Becker se différencie de la myopathie de Duchenne de Boulogne par :",
+          "options": [
+            "La protéine musculaire en cause",
+            "L'âge de début plus tardif",
+            "Des signes cliniques moins graves",
+            "Le décès plus tardif"
+          ],
+          "correct_option_ids": [
+            1,
+            2,
+            3
+          ]
+        }
+      ],
       "2026": [
         {
           "question": "La myopathie de Becker se différencie de la myopathie de Duchenne de Boulogne par :",
@@ -2623,6 +2733,33 @@
       ]
     },
     "Démences & maladie d'Alzheimer": {
+      "2027": [
+        {
+          "question": "La maladie d'Alzheimer se caractérise par les signes suivants sauf un :",
+          "options": [
+            "Aphasie",
+            "Apraxie",
+            "Agnosie",
+            "Syndrome pyramidal"
+          ],
+          "correct_option_ids": [
+            3
+          ]
+        },
+        {
+          "question": "La maladie d'Alzheimer est due à :",
+          "options": [
+            "Une accumulation anormale de la protéine TAU",
+            "Une accumulation de corps de Lewy",
+            "Une accumulation de corps de Pick",
+            "Un développement anormal de protéines Béta-amyloïdes"
+          ],
+          "correct_option_ids": [
+            0,
+            3
+          ]
+        }
+      ],
       "2026": [
         {
           "question": "La maladie d'Alzheimer est due à :",
@@ -2812,6 +2949,72 @@
       ]
     },
     "Epilepsie & les syndromes épileptiques": {
+      "2027": [
+        {
+          "question": "Quelles sont les thérapeutiques utilisées en 1ère ligne en cas d'état de mal épileptique :",
+          "options": [
+            "Le diazépam",
+            "Le midazolam",
+            "La carbamazépine",
+            "L'acide valproïque"
+          ],
+          "correct_option_ids": [
+            0,
+            1
+          ]
+        },
+        {
+          "question": "Parmi les effets secondaires suivants, lequel est associé souvent à la lamotrigine ?",
+          "options": [
+            "Tremblement des extrémités",
+            "Hyponatrémie",
+            "Syndrome de Lyell",
+            "Algodystrophie"
+          ],
+          "correct_option_ids": [
+            2
+          ]
+        },
+        {
+          "question": "L'épilepsie de type petit mal pur est définie par l'une des propositions suivantes :",
+          "options": [
+            "Myoclonies bilatérales",
+            "Atonie avec chute",
+            "Crise généralisée tonique pure",
+            "Suspension brève de la conscience sans chute ni mouvements convulsifs"
+          ],
+          "correct_option_ids": [
+            3
+          ]
+        },
+        {
+          "question": "Quelles sont les situations qui indiquent un traitement de fond antiépileptique dès la 1ère crise :",
+          "options": [
+            "La découverte d'une lésion corticale préexistante à l'imagerie cérébrale",
+            "La crise est provoquée par une hypocalcémie sévère",
+            "L'existence d'une épilepsie familiale",
+            "La crise se répète 2 fois au cours des 12 premières heures"
+          ],
+          "correct_option_ids": [
+            0,
+            2
+          ]
+        },
+        {
+          "question": "Parmi les signes suivants, lesquels peuvent se voir en post critique d'une crise convulsive tonico-clonique généralisée ?",
+          "options": [
+            "La morsure latérale de la langue",
+            "Une paralysie de Todd",
+            "Une émission d'urine",
+            "Un coma postcritique"
+          ],
+          "correct_option_ids": [
+            0,
+            2,
+            3
+          ]
+        }
+      ],
       "2026": [
         {
           "question": "Quelles sont les thérapeutiques utilisées en 1ère ligne en cas d'état de mal épileptique :",
@@ -3667,6 +3870,20 @@
       ]
     },
     "Hémorragies méningées": {
+      "2027": [
+        {
+          "question": "Le traitement de l'hydrocéphalie aiguë de l'hémorragie méningée fait appel à (la réponse juste) :",
+          "options": [
+            "Une corticothérapie à forte dose",
+            "Le Mannitol en perfusion",
+            "Une valve de dérivation ventriculopéritonéale",
+            "Un drainage ventriculaire externe"
+          ],
+          "correct_option_ids": [
+            3
+          ]
+        }
+      ],
       "2025": [
         {
           "question": "L'étiologie la plus fréquente d'une hémorragie méningée spontanée est (La RJ) :",
@@ -4175,6 +4392,20 @@
       ]
     },
     "Les encéphalites neurologique": {
+      "2027": [
+        {
+          "question": "Toutes les anomalies suivantes du LCR peuvent se voir au cours d'une méningo-encéphalite herpétique, sauf une. Indiquez laquelle :",
+          "options": [
+            "Une hypercytose lymphocytaire modérée (< 500/mm3)",
+            "Une hyperprotéinorachie modérée (< 1 g/l)",
+            "Une hypoglycorachie franche",
+            "Un LCR faiblement hémorragique"
+          ],
+          "correct_option_ids": [
+            2
+          ]
+        }
+      ],
       "2026": [
         {
           "question": "L'encéphalite herpétique est caractérisée par :",
@@ -4281,6 +4512,46 @@
       ]
     },
     "Maladie de Parkinson & syndromes parkinsoniens": {
+      "2027": [
+        {
+          "question": "Dans la maladie de Parkinson, les structures anatomiques touchées par la dégénérescence sont :",
+          "options": [
+            "La capsule interne",
+            "Le striatum",
+            "Le locus niger",
+            "La capsule externe"
+          ],
+          "correct_option_ids": [
+            1,
+            2
+          ]
+        },
+        {
+          "question": "Dans la maladie de Parkinson, l'hypertonie est :",
+          "options": [
+            "Spastique",
+            "Plastique",
+            "Pyramidale",
+            "Extrapyramidale"
+          ],
+          "correct_option_ids": [
+            1,
+            3
+          ]
+        },
+        {
+          "question": "La dégénérescence parkinsonienne entraine une diminution de :",
+          "options": [
+            "L'acétylcholine",
+            "L'adrénaline",
+            "La dopamine",
+            "La noradrénaline"
+          ],
+          "correct_option_ids": [
+            2
+          ]
+        }
+      ],
       "2026": [
         {
           "question": "La dégénérescence parkinsonienne entraine une diminution de :",
@@ -4797,6 +5068,20 @@
       ]
     },
     "Maladies dégénératives du motoneurone": {
+      "2027": [
+        {
+          "question": "Parmi ces examens paracliniques, quel est celui qui est le plus contributif au diagnostic de la sclérose latérale amyotrophique :",
+          "options": [
+            "L'IRM cérébrale",
+            "L'électroencéphalographie",
+            "L'électromyographie",
+            "Les potentiels évoqués cérébraux"
+          ],
+          "correct_option_ids": [
+            2
+          ]
+        }
+      ],
       "2026": [
         {
           "question": "Parmi ces examens paracliniques quel est celui qui est le plus contributif au diagnostic de la sclérose latérale amyotrophique :",
@@ -5097,6 +5382,33 @@
       ]
     },
     "Myasthénie & syndromes myasthéniques": {
+      "2027": [
+        {
+          "question": "Le déficit observé au cours d'une myasthénie auto immune :",
+          "options": [
+            "Comporte une amyotrophie",
+            "Est variable au cours de la journée",
+            "Comporte une aggravation par l'effort uniquement dans le territoire intéressé",
+            "Apparaît après effort et touche même les muscles en dehors du territoire intéressé"
+          ],
+          "correct_option_ids": [
+            1,
+            3
+          ]
+        },
+        {
+          "question": "Tous ces traitements sont utilisés dans la myasthénie sauf un :",
+          "options": [
+            "Thymectomie",
+            "Corticothérapie",
+            "Immunosuppresseurs",
+            "L'interféron Béta"
+          ],
+          "correct_option_ids": [
+            3
+          ]
+        }
+      ],
       "2026": [
         {
           "question": "Parmi les signes oculomoteurs suivants lesquels vont se voir au cours d'une myasthénie ?",
@@ -6100,6 +6412,47 @@
       ]
     },
     "Neuropathies périphériques": {
+      "2027": [
+        {
+          "question": "Au cours du syndrome de Guillain Barré :",
+          "options": [
+            "Il y a habituellement des troubles sphinctériens",
+            "Les réflexes ostéotendineux sont abolis",
+            "Le risque majeur est l'atteinte respiratoire",
+            "Le déficit moteur peut toucher les muscles du visage"
+          ],
+          "correct_option_ids": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "question": "Dans la maladie de Charcot Marie Tooth, on retrouve :",
+          "options": [
+            "Une amyotrophie en jarretière",
+            "Un steppage",
+            "Une aphasie",
+            "Une paralysie faciale périphérique"
+          ],
+          "correct_option_ids": [
+            0,
+            1
+          ]
+        },
+        {
+          "question": "Une polyneuropathie est une atteinte :",
+          "options": [
+            "Symétrique et synchrone des nerfs périphériques",
+            "Asymétrique et asynchrone des troncs nerveux",
+            "Symétrique et synchrone des racines et des nerfs périphériques",
+            "Asymétrique et asynchrone des racines et des nerfs périphériques"
+          ],
+          "correct_option_ids": [
+            0
+          ]
+        }
+      ],
       "2026": [
         {
           "question": "Dans la maladie de Charcot Marie Tooth, on retrouve :",
@@ -6943,6 +7296,20 @@
       ]
     },
     "Sclérose en plaques (SEP)": {
+      "2027": [
+        {
+          "question": "Tous ces signes peuvent être révélateurs d'une sclérose en plaques sauf un :",
+          "options": [
+            "Marche à petits pas",
+            "Baisse de l'acuité visuelle",
+            "Diplopie",
+            "Fourmillement"
+          ],
+          "correct_option_ids": [
+            0
+          ]
+        }
+      ],
       "2026": [
         {
           "question": "Tous ces signes peuvent être révélateurs d'une sclérose en plaques sauf un :",
@@ -7624,6 +7991,21 @@
       ]
     },
     "Syndromes topographiques": {
+      "2027": [
+        {
+          "question": "Quels sont les signes évocateurs d'une paralysie faciale périphérique ?",
+          "options": [
+            "Préservation du territoire facial supérieur",
+            "Préservation du territoire facial inférieur",
+            "Signe de Charles Bell",
+            "Déviation de la bouche du côté sain"
+          ],
+          "correct_option_ids": [
+            2,
+            3
+          ]
+        }
+      ],
       "2026": [
         {
           "question": "Quel est le siège d'un infarctus cérébral annoncé par un grand vertige et s'exprimant par une atteinte du IX, du X et du V sensitif de façon homolatérale :",
@@ -8408,6 +8790,35 @@
       ]
     },
     "Syringomyélie & malformation de la charnière cervico-occipitale": {
+      "2027": [
+        {
+          "question": "Une brachycéphalie est :",
+          "options": [
+            "Due à la fermeture des deux sutures coronales",
+            "Due à la fermeture de la suture sagittale",
+            "Caractérisée par un crâne allongé dans le sens antéropostérieur",
+            "Caractérisée par un crâne allongé en hauteur"
+          ],
+          "correct_option_ids": [
+            0,
+            3
+          ]
+        },
+        {
+          "question": "Le bilan d'exploration d'une craniosténose fait appel à :",
+          "options": [
+            "Un EEG",
+            "Une angiographie cérébrale",
+            "Une TDM cérébrale",
+            "Un bilan visuel"
+          ],
+          "correct_option_ids": [
+            0,
+            2,
+            3
+          ]
+        }
+      ],
       "2025": [
         {
           "question": "L'impression basilaire :",
